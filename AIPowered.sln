@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AIPowered.Console", "AIPowered\AIPowered.Console.csproj", "{A5CE310C-0724-48D9-8EE7-D8077A06DA8F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AIPowered.Api", "AIPowered.Api\AIPowered.Api.csproj", "{1C6B3D28-7B9B-4A45-B38D-FFF7131DC754}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A5CE310C-0724-48D9-8EE7-D8077A06DA8F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A5CE310C-0724-48D9-8EE7-D8077A06DA8F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A5CE310C-0724-48D9-8EE7-D8077A06DA8F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A5CE310C-0724-48D9-8EE7-D8077A06DA8F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1C6B3D28-7B9B-4A45-B38D-FFF7131DC754}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1C6B3D28-7B9B-4A45-B38D-FFF7131DC754}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1C6B3D28-7B9B-4A45-B38D-FFF7131DC754}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1C6B3D28-7B9B-4A45-B38D-FFF7131DC754}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5A31F61E-8E87-45A3-AE2E-52DDA414A784}
+	EndGlobalSection
+EndGlobal
